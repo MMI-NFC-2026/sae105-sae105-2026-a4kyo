@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dévers — salle d’escalade associative à Grand-Charmont</title>
+    <meta name="description" content="Dévers, salle de bloc associative de 600 m² à Grand-Charmont : 250 blocs renouvelés chaque mois et des cours pour tous les âges.">
+
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="" width="24" height="24">
+        Dévers
+      </a>
+
+      <button class="bouton-icone" type="button" popovertarget="menu">
+        <img src="assets/icons/menu.svg" alt="Menu" width="24" height="24">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <div class="menu__haut">
+          <a class="logo" href="index.html">
+            <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+            Dévers
+          </a>
+          <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
+            <img src="assets/icons/fermer.svg" alt="Fermer le menu" width="24" height="24">
+          </button>
+        </div>
+        <ul class="menu__liste">
+            <li><a href="index.html" aria-current="page">Accueil</a></li>
+            <li><a href="cours.html">Les cours</a></li>
+            <li><a href="l-association.html">L’association</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="accroche">
+        <p class="etiquette">Escalade associative</p>
+        <h1>Des prises, des copains, et le sol jamais très loin.</h1>
+        <p class="chapo">Une salle de bloc de 600 m² gérée par ses grimpeurs : 250 blocs renouvelés chaque mois, des cours pour tous les âges et un tarif qui ne vous fera pas tomber.</p>
+        <a class="btn" href="cours.html">
+          Voir les cours
+          <img src="assets/icons/fleche-clair.svg" alt="" width="24" height="24">
+        </a>
+        <div class="photo">
+          <img src="assets/img/accroche.avif" alt="Une grimpeuse de dos sur un mur de bloc coloré" width="640" height="393" fetchpriority="high">
+        </div>
+      </div>
+
+      <section class="section section--carte">
+        <h2>Les cours de la saison</h2>
+        <p>De septembre à juin, hors vacances scolaires. La séance d’essai est offerte.</p>
+        <ul class="cartes">
+          <li>
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-1-petits-grimpeurs.avif" alt="Un enfant sur un mur d’escalade aux prises colorées" width="640" height="360" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Découverte</p>
+                <h3 class="carte__titre"><a href="petits-grimpeurs.html">Petits grimpeurs</a></h3>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Mercredi · 14 h – 15 h 30</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> 6 à 11 ans</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-3-premiers-pas-adultes.avif" alt="Un adulte qui débute, un moniteur à côté de lui" width="640" height="426" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Découverte</p>
+                <h3 class="carte__titre">Premiers pas adultes</h3>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Mardi · 19 h – 20 h 30</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> Adultes débutants</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-4-technique-et-lecture-de-bloc.avif" alt="Une grimpeuse sous un mur en dévers" width="640" height="426" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Progression</p>
+                <h3 class="carte__titre"><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h3>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Jeudi · 19 h – 21 h</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> Adultes</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+        <p>
+          <a class="btn btn--secondaire" href="cours.html">
+            Les 6 cours
+            <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+          </a>
+        </p>
+      </section>
+
+      <section class="section" id="premiere-seance">
+        <h2>Votre première séance</h2>
+        <ol class="etapes">
+          <li>
+            <div>
+              <h3>Vous réservez une séance d’essai</h3>
+              <p>Gratuite, avec un moniteur, pour découvrir la salle et ses règles.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Vous apprenez à tomber</h3>
+              <p>C’est le premier geste : se réceptionner sur le tapis sans se faire mal.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Vous grimpez</h3>
+              <p>Les premiers blocs se montent presque comme une échelle. Les autres, ça viendra.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section section--sombre section--serree" aria-label="Témoignage">
+        <figure class="citation">
+          <blockquote>
+            <p>« J’avais le vertige en haut d’un escabeau. Aujourd’hui, je passe mes jeudis soir la tête en bas sous le dévers. »</p>
+          </blockquote>
+          <figcaption>Karine, adhérente depuis 2025</figcaption>
+        </figure>
+      </section>
+
+      <section class="section section--serree">
+        <h2>Adhérer : 180 € l’année</h2>
+        <p>L’adhésion donne un accès libre à la salle tous les jours, la location de chaussons à moitié prix et des réductions sur les cours. Tarif réduit à 120 € pour les moins de 18 ans et les étudiants.</p>
+        <p>
+          <a class="btn" href="contact.html">
+            Réserver une séance d’essai
+            <img src="assets/icons/fleche-clair.svg" alt="" width="24" height="24">
+          </a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+        Dévers
+      </a>
+      <address>
+        <strong>Salle d’escalade associative</strong>
+        <span>18 rue de la Halle, 25200 Grand-Charmont</span>
+        <span>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</span>
+      </address>
+      <ul class="site-footer__contact">
+        <li>
+          <img src="assets/icons/courriel-clair.svg" alt="Courriel :" width="20" height="20">
+          <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a>
+        </li>
+        <li>
+          <img src="assets/icons/telephone-clair.svg" alt="Téléphone :" width="20" height="20">
+          <a href="tel:+33353010077">03 53 01 00 77</a>
+        </li>
+      </ul>
+      <nav aria-label="Liens du pied de page">
+        <ul class="site-footer__liens">
+          <li><a href="cours.html">Les cours</a></li>
+          <li><a href="l-association.html">L’association</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Dévers — association loi 1901</small></p>
+    </footer>
+  </body>
+</html>
