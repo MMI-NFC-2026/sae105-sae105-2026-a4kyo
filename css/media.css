@@ -246,3 +246,140 @@ html:has(.menu:popover-open) {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-7) var(--gouttiere);
+}
+
+.section--carte {
+  background-color: var(--surface-carte);
+}
+
+.section--sombre {
+  background-color: var(--surface-sombre);
+  color: var(--texte-inverse);
+}
+
+.section--serree {
+  gap: var(--space-4);
+}
+
+.contenu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+  padding: var(--space-4) var(--gouttiere) var(--space-7);
+}
+
+.contenu > * {
+  width: 100%;
+}
+
+.contenu > .btn,
+.contenu > .etiquette {
+  width: auto;
+}
+
+.bloc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.bloc--serre {
+  gap: var(--space-2);
+}
+
+.accroche {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-6) var(--gouttiere) var(--space-7);
+}
+
+.accroche > .photo {
+  width: 100%;
+}
+
+.chapo {
+  font-size: var(--text-m);
+  line-height: 1.45;
+  color: var(--texte-secondaire);
+}
+
+.fil-ariane ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-s);
+  line-height: 1.43;
+  color: var(--texte-secondaire);
+}
+
+.fil-ariane li + li::before {
+  content: "/";
+  margin-right: var(--space-2);
+}
+
+.etiquette {
+  display: inline-block;
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-3);
+  border-radius: 999px;
+  background-color: var(--accent-doux);
+  color: var(--texte);
+  font-size: var(--text-s);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--cible);
+  padding: var(--space-3) var(--space-5);
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  background-color: var(--accent);
+  color: var(--texte-inverse);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--duree), color var(--duree), transform var(--duree-mouvement);
+}
+
+.btn:hover {
+  background-color: var(--texte);
+  border-color: var(--texte);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn--secondaire {
+  border-color: var(--texte);
+  background-color: transparent;
+  color: var(--texte);
+}
+
+.btn--secondaire:hover {
+  background-color: var(--texte);
+  color: var(--texte-inverse);
+}
+
+.btn--secondaire:hover img {
+  filter: invert(1);
+}
