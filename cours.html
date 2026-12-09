@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les cours — Dévers</title>
+    <meta name="description" content="Les 6 cours d’escalade de Dévers, pour enfants, ados, adultes et familles, encadrés par un moniteur diplômé d’État.">
+
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="" width="24" height="24">
+        Dévers
+      </a>
+
+      <button class="bouton-icone" type="button" popovertarget="menu">
+        <img src="assets/icons/menu.svg" alt="Menu" width="24" height="24">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <div class="menu__haut">
+          <a class="logo" href="index.html">
+            <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+            Dévers
+          </a>
+          <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
+            <img src="assets/icons/fermer.svg" alt="Fermer le menu" width="24" height="24">
+          </button>
+        </div>
+        <ul class="menu__liste">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cours.html" aria-current="page">Les cours</a></li>
+            <li><a href="l-association.html">L’association</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contenu">
+      <nav class="fil-ariane" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="cours.html" aria-current="page">Les cours</a></li>
+        </ol>
+      </nav>
+
+        <div class="bloc">
+          <h1>Les cours</h1>
+          <p class="chapo">Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les chaussons sont à prévoir, et ils se louent sur place.</p>
+        </div>
+
+        <form id="filtres" action="cours.html">
+          <fieldset class="formulaire formulaire--encadre">
+            <legend>Filtrer les cours</legend>
+            <p class="champ">
+              <label for="public">Public</label>
+              <select id="public" name="public">
+                <option value="tous">Tous</option>
+                <option value="enfants">Enfants</option>
+                <option value="ados">Ados</option>
+                <option value="adultes">Adultes</option>
+                <option value="familles">Familles</option>
+              </select>
+            </p>
+            <p class="champ">
+              <label for="niveau">Niveau</label>
+              <select id="niveau" name="niveau">
+                <option value="tous">Tous</option>
+                <option value="découverte">Découverte</option>
+                <option value="progression">Progression</option>
+                <option value="perfectionnement">Perfectionnement</option>
+              </select>
+            </p>
+            <button class="btn" type="submit">Filtrer</button>
+          </fieldset>
+        </form>
+
+        <p class="compteur" role="status">6 cours cette saison</p>
+
+        <ul class="cartes">
+          <li data-public="enfants" data-niveau="découverte">
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-1-petits-grimpeurs.avif" alt="Un enfant sur un mur d’escalade aux prises colorées" width="640" height="360" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Découverte</p>
+                <h2 class="carte__titre"><a href="petits-grimpeurs.html">Petits grimpeurs</a></h2>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Mercredi · 14 h – 15 h 30</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> 6 à 11 ans</p>
+              </div>
+            </article>
+          </li>
+          <li data-public="ados" data-niveau="progression">
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-2-ados-en-bloc.avif" alt="Un adolescent en plein mouvement sur un bloc" width="640" height="360" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Progression</p>
+                <h2 class="carte__titre">Ados en bloc</h2>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Mercredi · 16 h – 18 h</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> 12 à 17 ans</p>
+              </div>
+            </article>
+          </li>
+          <li data-public="adultes" data-niveau="découverte">
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-3-premiers-pas-adultes.avif" alt="Un adulte qui débute, un moniteur à côté de lui" width="640" height="426" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Découverte</p>
+                <h2 class="carte__titre">Premiers pas adultes</h2>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Mardi · 19 h – 20 h 30</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> Adultes débutants</p>
+              </div>
+            </article>
+          </li>
+          <li data-public="adultes" data-niveau="progression">
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-4-technique-et-lecture-de-bloc.avif" alt="Une grimpeuse sous un mur en dévers" width="640" height="426" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Progression</p>
+                <h2 class="carte__titre"><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h2>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Jeudi · 19 h – 21 h</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> Adultes</p>
+              </div>
+            </article>
+          </li>
+          <li data-public="ados adultes" data-niveau="perfectionnement">
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-5-entrainement-competition.avif" alt="Un grimpeur suspendu par les doigts" width="640" height="426" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Perfectionnement</p>
+                <h2 class="carte__titre">Entraînement compétition</h2>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Lundi · 18 h – 20 h</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> Dès 14 ans, sur sélection</p>
+              </div>
+            </article>
+          </li>
+          <li data-public="familles" data-niveau="découverte">
+            <article class="carte">
+              <div class="photo photo--large">
+                <img src="assets/img/item-6-grimpe-en-famille.avif" alt="Un parent et un enfant au pied d’un mur d’escalade" width="640" height="360" loading="lazy">
+              </div>
+              <div class="carte__contenu">
+                <p class="etiquette">Découverte</p>
+                <h2 class="carte__titre">Grimpe en famille</h2>
+                <p class="info"><img src="assets/icons/horloge.svg" alt="Horaire :" width="16" height="16"> Samedi · 10 h – 11 h 30</p>
+                <p class="info"><img src="assets/icons/groupe.svg" alt="Public :" width="16" height="16"> Un adulte et un enfant dès 4 ans</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+        Dévers
+      </a>
+      <address>
+        <strong>Salle d’escalade associative</strong>
+        <span>18 rue de la Halle, 25200 Grand-Charmont</span>
+        <span>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</span>
+      </address>
+      <ul class="site-footer__contact">
+        <li>
+          <img src="assets/icons/courriel-clair.svg" alt="Courriel :" width="20" height="20">
+          <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a>
+        </li>
+        <li>
+          <img src="assets/icons/telephone-clair.svg" alt="Téléphone :" width="20" height="20">
+          <a href="tel:+33353010077">03 53 01 00 77</a>
+        </li>
+      </ul>
+      <nav aria-label="Liens du pied de page">
+        <ul class="site-footer__liens">
+          <li><a href="cours.html">Les cours</a></li>
+          <li><a href="l-association.html">L’association</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Dévers — association loi 1901</small></p>
+    </footer>
+  </body>
+</html>
