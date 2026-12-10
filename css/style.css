@@ -715,6 +715,36 @@ img[data-full-img] {
   accent-color: var(--accent);
 }
 
+.choix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.choix legend {
+  width: 100%;
+  padding: 0;
+  font-weight: 700;
+}
+
+.choix label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--cible);
+}
+
+.choix input {
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
 .compteur {
   font-weight: 700;
 }
