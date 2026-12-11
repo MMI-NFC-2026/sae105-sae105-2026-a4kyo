@@ -418,6 +418,14 @@ html:has(.menu:popover-open) {
   aspect-ratio: 310 / 176;
 }
 
+.video {
+  display: block;
+  max-height: 80vh;
+  margin-inline: auto;
+  border-radius: var(--rayon);
+  background-color: var(--surface-sombre);
+}
+
 .legende {
   margin-top: var(--space-3);
   font-size: var(--text-s);

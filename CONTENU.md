@@ -266,4 +266,4 @@ Les données du formulaire de contact servent uniquement à répondre à votre d
 
 **Crédits**
 
-Site réalisé par Mael Pecquet--Valleix, étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : unsplash . Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).
+Site réalisé par Mael Pecquet--Valleix, étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : unsplash . Vidéo : Pavel Danilyuk, Pexels. Polices : [noms et licence]. Icônes : Lucide (licence ISC).
