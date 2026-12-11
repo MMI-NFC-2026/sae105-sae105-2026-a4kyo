@@ -10,6 +10,7 @@
     <link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
+    <script src="src/js/lightbox.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -58,9 +59,9 @@
         </div>
 
         <figure>
-          <div class="photo">
+          <a class="photo" href="assets/img/item-4-technique-et-lecture-de-bloc.avif" data-lightbox data-legende="Lecture d’un bloc avant l’essai, sous le grand dévers.">
             <img src="assets/img/item-4-technique-et-lecture-de-bloc.avif" alt="Une grimpeuse sous un mur en dévers" width="640" height="426" fetchpriority="high">
-          </div>
+          </a>
           <figcaption class="legende">Lecture d’un bloc avant l’essai, sous le grand dévers.</figcaption>
         </figure>
 
@@ -124,11 +125,15 @@
         <section class="bloc">
           <h2>En images</h2>
           <ul class="galerie">
-            <li class="photo photo--carre">
-              <img src="assets/img/fiche-2-galerie-1.avif" alt="Des mains couvertes de magnésie sur une prise" width="320" height="213" loading="lazy" data-full-img="medias/fiche-2-galerie-1.jpg">
+            <li>
+              <a class="photo photo--carre" href="assets/img/fiche-2-galerie-1.avif" data-lightbox>
+                <img src="assets/img/fiche-2-galerie-1.avif" alt="Des mains couvertes de magnésie sur une prise" width="320" height="213" loading="lazy">
+              </a>
             </li>
-            <li class="photo photo--carre">
-              <img src="assets/img/fiche-2-galerie-2.avif" alt="Un grimpeur qui observe le mur, bras croisés" width="320" height="213" loading="lazy" data-full-img="medias/fiche-2-galerie-2.jpg">
+            <li>
+              <a class="photo photo--carre" href="assets/img/fiche-2-galerie-2.avif" data-lightbox>
+                <img src="assets/img/fiche-2-galerie-2.avif" alt="Un grimpeur qui observe le mur, bras croisés" width="320" height="213" loading="lazy">
+              </a>
             </li>
           </ul>
         </section>
@@ -184,8 +189,22 @@
       </nav>
       <p class="site-footer__copyright"><small>© 2027 Dévers — association loi 1901</small></p>
     </footer>
-    <dialog id="lightbox" aria-label="Photo agrandie">
-      <img src="assets/img/fiche-2-galerie-1.avif" alt="Des mains couvertes de magnésie sur une prise">
+    <dialog class="lightbox" id="lightbox" aria-label="Photo agrandie">
+      <figure class="lightbox__photo">
+        <img src="assets/img/item-4-technique-et-lecture-de-bloc.avif" alt="Une grimpeuse sous un mur en dévers">
+        <figcaption class="legende"></figcaption>
+      </figure>
+      <div class="lightbox__boutons">
+        <button class="bouton-icone lightbox__precedent" type="button">
+          <img src="assets/icons/fleche-clair.svg" alt="Photo précédente" width="24" height="24">
+        </button>
+        <button class="bouton-icone lightbox__suivant" type="button">
+          <img src="assets/icons/fleche-clair.svg" alt="Photo suivante" width="24" height="24">
+        </button>
+        <button class="bouton-icone lightbox__fermer" type="button">
+          <img src="assets/icons/fermer.svg" alt="Fermer la photo" width="24" height="24">
+        </button>
+      </div>
     </dialog>
   </body>
 </html>

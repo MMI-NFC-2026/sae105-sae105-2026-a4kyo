@@ -599,29 +599,60 @@ html:has(.menu:popover-open) {
   flex: 1;
 }
 
-img[data-full-img] {
+a.photo {
+  display: block;
   cursor: zoom-in;
 }
 
-#lightbox {
-  padding: var(--space-2);
+.lightbox {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: var(--space-5) var(--gouttiere);
   border: 0;
-  border-radius: var(--rayon);
-  background-color: var(--surface);
+  background-color: var(--surface-sombre);
+  color: var(--texte-inverse);
 }
 
-#lightbox img {
-  display: block;
-  max-width: 85vw;
-  max-height: 80vh;
-}
-
-#lightbox::backdrop {
-  background-color: rgb(29 43 36 / 0.8);
-}
-
-#lightbox[open] {
+.lightbox[open] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-5);
   animation: zoom var(--duree-mouvement);
+}
+
+.lightbox__photo img {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  margin-inline: auto;
+}
+
+.lightbox .legende {
+  color: var(--texte-inverse);
+  text-align: center;
+}
+
+.lightbox__boutons {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+.lightbox__boutons .bouton-icone {
+  border: 2px solid var(--texte-inverse);
+  border-radius: 999px;
+}
+
+.lightbox__precedent img {
+  transform: scaleX(-1);
+}
+
+.lightbox::backdrop {
+  background-color: var(--surface-sombre);
 }
 
 @keyframes zoom {

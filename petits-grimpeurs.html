@@ -10,6 +10,7 @@
     <link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
+    <script src="src/js/lightbox.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -58,13 +59,12 @@
         </div>
 
         <figure>
-          <div class="photo">
+          <a class="photo" href="assets/img/item-1-petits-grimpeurs.avif" data-lightbox data-legende="Les petits grimpeurs sur le mur des débutants.">
             <img src="assets/img/item-1-petits-grimpeurs.avif" alt="Un enfant sur un mur d’escalade aux prises colorées" width="640" height="360" fetchpriority="high">
-          </div>
+          </a>
           <figcaption class="legende">Les petits grimpeurs sur le mur des débutants.</figcaption>
         </figure>
 
-        <section aria-label="Infos pratiques">
           <dl class="infos">
             <div>
               <dt>Public</dt>
@@ -124,13 +124,18 @@
         <section class="bloc">
           <h2>En images</h2>
           <ul class="galerie">
-            <li class="photo photo--carre">
-              <img src="assets/img/fiche-1-galerie-1.avif" alt="Des chaussons d’escalade et de la magnésie" width="320" height="213" loading="lazy" data-full-img="medias/fiche-1-galerie-1.jpg">
+            <li>
+              <a class="photo photo--carre" href="assets/img/fiche-1-galerie-1.avif" data-lightbox>
+                <img src="assets/img/fiche-1-galerie-1.avif" alt="Des chaussons d’escalade et de la magnésie" width="320" height="213" loading="lazy">
+              </a>
             </li>
-            <li class="photo photo--carre">
-              <img src="assets/img/fiche-1-galerie-2.avif" alt="Un groupe d’enfants assis devant un mur d’escalade" width="320" height="480" loading="lazy" data-full-img="medias/fiche-1-galerie-2.jpg">
+            <li>
+              <a class="photo photo--carre" href="assets/img/fiche-1-galerie-2.avif" data-lightbox>
+                <img src="assets/img/fiche-1-galerie-2.avif" alt="Un groupe d’enfants assis devant un mur d’escalade" width="320" height="480" loading="lazy">
+              </a>
             </li>
-          </ul>
+          </ul>  
+
         </section>
 
         <section class="bloc">
@@ -184,8 +189,22 @@
       </nav>
       <p class="site-footer__copyright"><small>© 2027 Dévers — association loi 1901</small></p>
     </footer>
-    <dialog id="lightbox" aria-label="Photo agrandie">
-      <img src="assets/img/fiche-1-galerie-1.avif" alt="Des chaussons d’escalade et de la magnésie">
+    <dialog class="lightbox" id="lightbox" aria-label="Photo agrandie">
+      <figure class="lightbox__photo">
+        <img src="assets/img/item-1-petits-grimpeurs.avif" alt="Un enfant sur un mur d’escalade aux prises colorées">
+        <figcaption class="legende"></figcaption>
+      </figure>
+      <div class="lightbox__boutons">
+        <button class="bouton-icone lightbox__precedent" type="button">
+          <img src="assets/icons/fleche-clair.svg" alt="Photo précédente" width="24" height="24">
+        </button>
+        <button class="bouton-icone lightbox__suivant" type="button">
+          <img src="assets/icons/fleche-clair.svg" alt="Photo suivante" width="24" height="24">
+        </button>
+        <button class="bouton-icone lightbox__fermer" type="button">
+          <img src="assets/icons/fermer.svg" alt="Fermer la photo" width="24" height="24">
+        </button>
+      </div>
     </dialog>
   </body>
 </html>
