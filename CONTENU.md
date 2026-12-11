@@ -258,7 +258,7 @@ Association Dévers, loi 1901, 18 rue de la Halle, 25200 Grand-Charmont. Directe
 
 **Hébergement**
 
-[À compléter : l’hébergeur réel de votre site, son adresse.]
+netlify.com
 
 **Données personnelles**
 
@@ -266,4 +266,4 @@ Les données du formulaire de contact servent uniquement à répondre à votre d
 
 **Crédits**
 
-Site réalisé par [prénom et nom], étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : [auteurs, Unsplash]. Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).
+Site réalisé par Mael Pecquet--Valleix, étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : unsplash . Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).

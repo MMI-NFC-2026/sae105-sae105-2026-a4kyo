@@ -12,7 +12,5 @@
 
 - **Nom** : Mael PECQUET- - VALLEIX
 - **Groupe** : Gr B2
-- **URL du site** :
+- **URL du site** :https://effulgent-baklava-a6bb03.netlify.app
 - **URL Figma** : https://www.figma.com/design/FsjnvNMSKy4INlwrV5aXQj
-
-Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
