@@ -12,5 +12,5 @@
 
 - **Nom** : Mael PECQUET- - VALLEIX
 - **Groupe** : Gr B2
-- **URL du site** :https://effulgent-baklava-a6bb03.netlify.app
+- **URL du site** : https://pecquet.fr (infomaniak)
 - **URL Figma** : https://www.figma.com/design/FsjnvNMSKy4INlwrV5aXQj
